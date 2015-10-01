@@ -1,0 +1,1 @@
+Esta mejora consistirá en la creación de un método que obtenga el menor número mas pequeño de la lista.
