@@ -1,0 +1,1 @@
+Esta mejora consiste en la implementación del metodo greaterThanOne que indica si una fracción es mayor que uno (devuelve un booleano)
