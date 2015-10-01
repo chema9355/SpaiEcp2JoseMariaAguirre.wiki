@@ -1,0 +1,1 @@
+Esta mejora consiste en crear un método que calcule la multiplicación de los números de una lista
