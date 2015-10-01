@@ -1,0 +1,1 @@
+Esta mejora consiste en incluir el método isPropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
