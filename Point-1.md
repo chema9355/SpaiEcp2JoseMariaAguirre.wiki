@@ -1,0 +1,1 @@
+Esta mejora consistirá en añadir una tercera coordenada al punto, modificar los métodos para que funcionen correctamente con una nueva coordenada y modificar los test para que se adecuen a la clase con una nueva coordenada
