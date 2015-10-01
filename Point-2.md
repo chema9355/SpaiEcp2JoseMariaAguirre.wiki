@@ -1,0 +1,1 @@
+Esta mejora consistirá en añadir métodos que permitan modificar cada una de las coordenadas de un punto, la x, la y y la z. Debe realizarse antes la mejora Punto 1.
