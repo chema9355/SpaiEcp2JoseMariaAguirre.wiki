@@ -1,0 +1,1 @@
+Esta mejora consiste en cambiar el formato del String para que todos los Strings se representen con mayusculas
