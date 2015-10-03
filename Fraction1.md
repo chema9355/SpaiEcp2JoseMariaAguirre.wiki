@@ -1,1 +1,1 @@
-Esta mejora consiste en crear el metodo IsEquivalent que dado dos enteros (numerador y denominador) nos diga si la fracción es equivalente a la dada
+Esta mejora consiste en crear el metodo IsEquivalent que recibe una fraccion y nos dice si equivalente a la que llama al método
