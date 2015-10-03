@@ -1,1 +1,1 @@
-Esta mejora consiste en la implementación del metodo greaterThanOne que indica si una fracción es mayor que uno (devuelve un booleano)
+Esta mejora consiste en la implementación del metodo IntegerNumber que indica si una fracción represente o no un numero entero, es decir que al dividir el numerador por el denominador el resto da cero.
