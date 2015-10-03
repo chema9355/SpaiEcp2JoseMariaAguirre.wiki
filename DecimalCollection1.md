@@ -1,1 +1,1 @@
-Esta mejora consistirá en la creación de un método que obtenga el menor número mas pequeño de la lista.
+Esta mejora consistirá en la creación de un método lower() que obtenga el número mas pequeño de la lista.
